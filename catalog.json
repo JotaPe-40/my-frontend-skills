@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "skills": [
+    {
+      "name": "pesquisar-skills-frontend",
+      "area": "_regra",
+      "path": "skills/_regra/pesquisar-skills-frontend",
+      "description": "Obrigatório antes de criar, refazer ou revisar qualquer front-end (site, landing page, app web ou mobile, dashboard, componente, animação): escolhe as skills certas no repositório my-frontend-skills e as aplica.",
+      "source": "própria",
+      "commit": null,
+      "license": "MIT"
+    },
+    {
+      "name": "apple-design",
+      "area": "acabamento",
+      "path": "skills/acabamento/apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "emil-design-eng",
+      "area": "acabamento",
+      "path": "skills/acabamento/emil-design-eng",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "animate",
+      "area": "animacao",
+      "path": "skills/animacao/animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "animation-performance",
+      "area": "animacao",
+      "path": "skills/animacao/animation-performance",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "animation-vocabulary",
+      "area": "animacao",
+      "path": "skills/animacao/animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "choreograph",
+      "area": "animacao",
+      "path": "skills/animacao/choreograph",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "find-animation-opportunities",
+      "area": "animacao",
+      "path": "skills/animacao/find-animation-opportunities",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "gestures",
+      "area": "animacao",
+      "path": "skills/animacao/gestures",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "improve-animations",
+      "area": "animacao",
+      "path": "skills/animacao/improve-animations",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "interrupt-ui",
+      "area": "animacao",
+      "path": "skills/animacao/interrupt-ui",
+      "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "remove-animations",
+      "area": "animacao",
+      "path": "skills/animacao/remove-animations",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "review-animations",
+      "area": "animacao",
+      "path": "skills/animacao/review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "frontend-design",
+      "area": "direcao-visual",
+      "path": "skills/direcao-visual/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "source": "https://github.com/anthropics/skills",
+      "commit": "c82f95b",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "impeccable",
+      "area": "direcao-visual",
+      "path": "skills/direcao-visual/impeccable",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "source": "https://github.com/pbakaus/impeccable",
+      "commit": "46fe6de",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "animate-expo",
+      "area": "mobile",
+      "path": "skills/mobile/animate-expo",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "mobile-native",
+      "area": "mobile",
+      "path": "skills/mobile/mobile-native",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "ask-sonner",
+      "area": "pesquisa-e-bibliotecas",
+      "path": "skills/pesquisa-e-bibliotecas/ask-sonner",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "pick-ui-library",
+      "area": "pesquisa-e-bibliotecas",
+      "path": "skills/pesquisa-e-bibliotecas/pick-ui-library",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "prototype",
+      "area": "pesquisa-e-bibliotecas",
+      "path": "skills/pesquisa-e-bibliotecas/prototype",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "ui-research",
+      "area": "pesquisa-e-bibliotecas",
+      "path": "skills/pesquisa-e-bibliotecas/ui-research",
+      "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent. Use when the user asks to research a component, pattern, flow, or interaction, asks \"how do the best apps do this?\", wants references, prior art, or inspiration before designing, or asks for UI research to hand off. Not for research unrelated to interfaces. For building several versions to compare use prototype; for naming an effect use animation-vocabulary.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "accessibility",
+      "area": "qualidade",
+      "path": "skills/qualidade/accessibility",
+      "description": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI for accessibility compliance, keyboard navigation, or screen-reader support.",
+      "source": "https://github.com/affaan-m/everything-claude-code",
+      "commit": "794513a",
+      "license": "MIT"
+    },
+    {
+      "name": "break-ui",
+      "area": "qualidade",
+      "path": "skills/qualidade/break-ui",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "fix-layout-shift",
+      "area": "qualidade",
+      "path": "skills/qualidade/fix-layout-shift",
+      "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    },
+    {
+      "name": "learn-taste",
+      "area": "qualidade",
+      "path": "skills/qualidade/learn-taste",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+      "source": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b",
+      "license": "MIT"
+    }
+  ]
+}

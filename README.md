@@ -1,0 +1,77 @@
+# My Frontend Skills
+
+Um só lugar com as melhores skills de design e front-end para agentes de IA (Claude Code, Antigravity, Codex, Cursor, Gemini CLI e outros). Reúne skills de vários repositórios, com crédito e licença de cada autor, e as skills criadas por mim.
+
+Agentes: leiam [`AGENTS.md`](AGENTS.md) antes de fazer qualquer front-end. A lista completa para máquina está em [`catalog.json`](catalog.json).
+
+## Vou fazer… → use…
+
+| Situação | Skills |
+|---|---|
+| Qualquer tela ou página nova | `frontend-design` + `impeccable` |
+| Criticar ou auditar uma UI que já existe | `impeccable` (`critique`, `audit`) |
+| Polir antes de entregar | `impeccable` (`polish`, `harden`), `break-ui` |
+| Hover, press, popover, tooltip, detalhes que fazem a UI parecer boa | `emil-design-eng` |
+| Visual e movimento no estilo Apple (springs, materiais, tipografia) | `apple-design` |
+| Criar uma animação | `animate` |
+| Revisar animações de um diff | `review-animations` |
+| Auditar as animações do projeto inteiro | `improve-animations` |
+| "O que poderia animar aqui?" | `find-animation-opportunities` |
+| "Está animado demais / parece lento" | `remove-animations` |
+| Vários elementos animando juntos (stagger, entrada de hero) | `choreograph` |
+| Arrastar, deslizar, sheets, drawers | `gestures` |
+| Animação travando / perdendo frames | `animation-performance` |
+| Animação que pula ou não deixa clicar no meio | `interrupt-ui` |
+| Não sei o nome do efeito que eu quero | `animation-vocabulary` |
+| Site web que vai ser usado no celular / PWA | `mobile-native` |
+| App React Native ou Expo | `animate-expo` |
+| Escolher biblioteca de UI (toast, drawer, cmdk, gráficos, DnD) | `pick-ui-library` |
+| Usar o Sonner (toasts) | `ask-sonner` |
+| Ver como os melhores produtos resolvem um componente | `ui-research` |
+| Comparar várias versões de um componente | `prototype` |
+| Acessibilidade (teclado, leitor de tela, contraste, WCAG) | `accessibility` |
+| Conteúdo que "pula" ao carregar (CLS) | `fix-layout-shift` |
+| Fim da sessão: transformar correções em regras no DESIGN.md | `learn-taste` |
+
+## Organização
+
+```
+AGENTS.md          a regra para qualquer agente
+catalog.json       nome, área, quando usar, caminho, fonte e licença de cada skill
+skills/
+  _regra/                  pesquisar-skills-frontend
+  direcao-visual/          frontend-design, impeccable
+  acabamento/              emil-design-eng, apple-design
+  animacao/                animate, review-animations, improve-animations, ...
+  mobile/                  mobile-native, animate-expo
+  pesquisa-e-bibliotecas/  ui-research, pick-ui-library, prototype, ask-sonner
+  qualidade/               accessibility, break-ui, fix-layout-shift, learn-taste
+  minhas/                  skills criadas por mim
+licenses/          licenças e avisos das fontes
+scripts/atualizar.sh  puxa versões novas das fontes para comparar
+```
+
+Cada skill de terceiros tem um `FONTE.md` com autor, link, commit e licença. O conteúdo das skills de terceiros não foi alterado.
+
+## Como usar num projeto
+
+- **Sem instalar:** o agente clona este repositório e lê o `SKILL.md` que precisa (é o que a regra em `AGENTS.md` manda fazer).
+- **Instalar uma skill no Claude Code:** copie a pasta da skill para `.claude/skills/<nome>/` no projeto (ou `~/.claude/skills/` para todos os projetos).
+- **Outros agentes:** copie para a pasta de skills do agente (por exemplo `.agents/skills/`) ou aponte o agente para este repositório.
+- **Impeccable completo** (com detector e scripts): `npx impeccable install` na raiz do projeto.
+
+## Adicionar uma skill
+
+1. Coloque a pasta em `skills/<área>/<nome>/` com o `SKILL.md`.
+2. Se for de terceiros: só entre se a licença permitir redistribuição (MIT, Apache 2.0 etc.). Adicione o `FONTE.md` e a licença em `licenses/`.
+3. Verifique com o [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) (`skillspector scan <pasta> --no-llm`).
+4. Adicione uma linha na tabela "Vou fazer… → use…" e no `catalog.json`.
+
+## Créditos
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills), Emil Kowalski, MIT
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Paul Bakaus, Apache 2.0 (ver `licenses/pbakaus-impeccable-NOTICE.md`)
+- [anthropics/skills](https://github.com/anthropics/skills) (`frontend-design`), Anthropic, Apache 2.0
+- [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) (`accessibility`), Affaan Mustafa, MIT
+
+O conteúdo próprio deste repositório (README, AGENTS.md, a regra e `skills/minhas/`) está sob a licença MIT em [`LICENSE`](LICENSE). As skills de terceiros continuam sob a licença original de cada uma.
